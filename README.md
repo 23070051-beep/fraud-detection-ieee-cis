@@ -41,13 +41,13 @@ Hoặc chạy trên Google Colab với thư mục Drive chung (xem `EDA_colab.ip
 
 ## Phân công
 
-| Thành viên | Thuật toán / phần việc |
-|---|---|
-| [Tên] (nhóm trưởng) | Bài toán kinh doanh, khuyến nghị, ghép báo cáo, Decision Tree |
-| [Tên] | EDA, tiền xử lý, Naive Bayes |
-| [Tên] | Xử lý mất cân bằng, Logistic Regression, Random Forest, XGBoost |
-| [Tên] | MLP, Autoencoder |
-| [Tên] | Metric, hàm chi phí, so sánh mô hình, SVM, slide |
+| Tên | Vai trò | Nhiệm vụ | Đóng góp thêm |
+|---|---|---|---|
+| Hải Đông (nhóm trưởng) | Chốt đề, đăng ký bảng, tải dataset, thống nhất cấu trúc thư mục và cách chia tập | Bài toán kinh doanh, lợi ích, thách thức; điều phối tiến độ; GitHub; ghép báo cáo; phần khuyến nghị | Không |
+| Tran Nam Nguyen | EDA, tiền xử lý xong và lưu thành file chuẩn cho mọi người dùng chung | Mô tả dữ liệu, EDA, tiền xử lý, feature engineering, chia train/val/test theo thời gian | Không |
+| Minh Văn | Chạy các mô hình, fine-tune | Xử lý mất cân bằng (class weight, SMOTE, undersampling) + Logistic Regression, Random Forest, XGBoost, fine-tuning | Không |
+| Nguyễn Tiến Nghĩa | Đánh giá, so sánh, hàm chi phí, SHAP | MLP, Autoencoder, fine-tuning trên validation | Không |
+| AnhNgoc Hoang | Viết báo cáo, tập thuyết trình, họp hỏi đáp thử | Metric trên test, hàm chi phí, chọn ngưỡng, bảng so sánh, SHAP | Không |
 
 ## Quy tắc làm việc với Git
 
